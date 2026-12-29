@@ -7,7 +7,10 @@ Website von [Beutler Tech](https://beutler-tech.de): KI-Beratung und KI-Einführ
 | Datei | Inhalt |
 |-------|--------|
 | `index.html` | Startseite (inkl. SEO-Metadaten, strukturierte Daten und FAQ) |
-| `ueber-mich.html` | Über-mich-Seite (Foto später als `assets/img/david-beutler.jpg` ergänzen) |
+| `ki-beratung.html`, `ki-schulung.html`, `prozessautomatisierung.html`, `cloud-digitalisierung.html` | Leistungsseiten mit Paketen und Preisen |
+| `preise.html` | Alle Pakete und Preise, KI-Sparring, Konditionen |
+| `ratgeber.html`, `ratgeber-*.html` | Ratgeber (Blog): Übersicht und Artikel. Neue Artikel in der Übersicht und in `sitemap.xml` eintragen |
+| `ueber-mich.html` | Über-mich-Seite (Foto: `assets/img/david-beutler.jpg`) |
 | `impressum.html`, `datenschutz.html` | Pflichtangaben |
 | `404.html` | Fehlerseite für GitHub Pages |
 | `assets/css/style.css` | Gemeinsames Stylesheet |
